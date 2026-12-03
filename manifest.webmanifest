@@ -1,12 +1,12 @@
 {
-  "name": "My Finance — Gestão Familiar",
-  "short_name": "My Finance",
+  "name": "My Finance 2.1 — Gestão Familiar",
+  "short_name": "My Finance 2.1",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#080b0a",
   "theme_color": "#080b0a",
-  "description": "Gestão financeira familiar com cinco fundos e acompanhamento mensal.",
+  "description": "Gestão financeira familiar com cinco fundos e acompanhamento mensal. Versão 2.1.",
   "icons": [
     {
       "src": "icon.svg",
