@@ -1,12 +1,12 @@
 {
-  "name": "My Finance 2.1 — Gestão Financeira",
+  "name": "My Finance 2.2 — Gestão Financeira",
   "short_name": "My Finance",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#080b0a",
   "theme_color": "#080b0a",
-  "description": "Gestão financeira com cinco fundos, objetivos e gastos extraordinários.",
+  "description": "Gestão financeira com cinco fundos, objetivos financeiros e gastos extraordinários.",
   "icons": [
     {
       "src": "icon.svg",
