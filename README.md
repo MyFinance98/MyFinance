@@ -1,24 +1,12 @@
 # My Finance 2.1
 
-Aplicação PWA de gestão financeira familiar.
+## Funcionalidades desta atualização
+- Menu Bento numa página própria e cabeçalho fixo durante o scroll.
+- Objetivos financeiros com valor-alvo, valor reservado, prazo, progresso, edição e eliminação.
+- Registo de gastos extraordinários por conta, categoria, descrição e data.
+- Os gastos reduzem o saldo da conta selecionada e o capital total acumulado.
+- Editar ou apagar um gasto corrige os saldos automaticamente.
+- Não inclui despesas recorrentes nem orçamento para gastos do dia a dia.
 
-## Funcionalidades
-- Distribuição automática do capital pelas cinco categorias (35%, 20%, 20%, 15%, 10%).
-- Entradas extra adicionadas a qualquer momento e distribuídas imediatamente.
-- Confirmação do valor do capital base com a tecla Enter.
-- Registo de cada mês individualmente, com exportação PDF por mês.
-- Eliminação individual de um mês, retirando o respetivo valor do acumulado e mantendo os outros meses.
-- Arquivo local de documentos PDF e imagens através do IndexedDB.
-- Dados financeiros guardados localmente no navegador.
-
-## Publicar no GitHub Pages
-1. Carregue os cinco ficheiros deste pacote para a raiz do repositório.
-2. Em Settings > Pages, selecione Deploy from a branch, `main` e `/(root)`.
-3. Abra o endereço HTTPS publicado.
-
-## Nota sobre dados
-Os dados financeiros e documentos ficam guardados localmente neste navegador/dispositivo. Não existe sincronização automática entre dispositivos. Não limpe os dados do navegador nem desinstale a aplicação sem antes confirmar que tem os dados de que precisa.
-
-
-Versão 2.1 — inclui as abas ‘Distribuir capital’ (pré-visualização e confirmação de novo capital) e ‘As minhas contas’ (saldo atual, saldo ideal e diferença). As novas distribuições são acrescentadas aos saldos existentes sem substituir os valores anteriores.
-- Menu Bento no canto superior esquerdo, com acesso às páginas e atalhos para histórico, relatórios e definições.
+## Preservação dos dados
+Mantém `myFinanceState` no localStorage e `myFinanceDocuments` no IndexedDB. Atualize os ficheiros no mesmo endereço GitHub Pages e no mesmo navegador. Faça uma cópia de segurança antes da atualização; não limpe os dados do navegador nem desinstale a PWA. Os dados continuam locais e não existe sincronização cloud nesta versão.
